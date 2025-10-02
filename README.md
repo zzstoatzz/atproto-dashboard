@@ -24,7 +24,7 @@ AWS_BUCKET_NAME=your-s3-bucket
 
 2. **Install dependencies**:
 ```bash
-uv pip install -e .
+uv sync
 ```
 
 3. **Configure AWS credentials** in `~/.aws/credentials`:
